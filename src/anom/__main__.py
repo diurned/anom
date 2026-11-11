@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 
-from anom.cli import app
+lazy from anom.cli import app
 
 
 def main() -> None:

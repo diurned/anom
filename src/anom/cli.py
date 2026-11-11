@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 
 
-import os
-from anom.ner import anonymize
+lazy import os
+lazy from anom.ner import anonymize
 
 try:
     import typer
