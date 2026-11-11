@@ -1,0 +1,27 @@
+[project]
+name = "anom"
+version = "0.1.0"
+description = "Anonymize documents using Open-Label Zero-Shot NER."
+readme = "README.md"
+authors = [
+    { name = "Fastiraz", email = "92016718+Fastiraz@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "gliner>=0.2.30",
+    "gliner2[local]>=2.1.0",
+    "typer>=0.29.0",
+]
+
+[project.urls]
+homepage = "https://github.com/diurned/anom"
+issues = "https://github.com/diurned/anom/issues"
+repository = "https://github.com/diurned/anom"
+documentation = "https://diurned.github.io/grimoire/anom"
+
+[project.scripts]
+anom = "anom.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
