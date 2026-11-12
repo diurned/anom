@@ -19,7 +19,7 @@ for example `internal.acme.com` becomes `[DOMAIN_1]`.
 
 ```bash
 cd anom
-uv tool install .
+uv tool install git+https://github.com/diurned/anom.git
 ```
 
 ## Usage
